@@ -1,4 +1,6 @@
-☕ Cafe Website
+## CAFE BLANC
+
+### ☕ Cafe Website
 
 A simple and minimalist cafe website developed as a mini project during the end of my 3rd year in college.
 
