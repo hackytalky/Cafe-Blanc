@@ -21,7 +21,7 @@ The website features a clean and minimalist design inspired by the warm, creamy 
 - 
 🎯 Project Purpose
 
-This project was created as a college mini project to practice and strengthen my foundational web development skills, particularly in building and styling a functional website using basic front-end technologies.
+This project was created as a mini project during college days to practice and strengthen my foundational web development skills, particularly in building and styling a functional website using basic front-end technologies.
 
-This is a simple academic project and serves as part of my learning journey in web development.
+This is a simple project and serves as part of my learning journey in web development.
 ### Link : https://hackytalky.github.io/Cafe-Blanc/
